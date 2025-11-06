@@ -1,0 +1,104 @@
+
+:root {
+    --bs-primary: #3498db;
+}
+
+/* Navbar */
+.nav-link {
+    position: relative;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    padding: 8px 16px; /* optional for better spacing */
+    border-radius: 50px; /* optional for smoother background shape */
+}
+
+.nav-link:hover{
+    background-color: #a2bee952;
+    color: #000000 !important;
+}
+
+/* Icon Buttons */
+.icon-btn {
+    height: 40px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.icon-btn:hover {
+    background-color: #ebebeb !important;
+    color: #313131 !important;
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+    background-color: #3498db;
+    color: white;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-body a:hover {
+    color: #3498db !important;
+}
+
+/* Forms (Login/Signup) */
+.form-section {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.form-image {
+    border-radius: 10px;
+}
+
+/* Buttons */
+.btn-hover-only {
+    transition: all 0.3s ease;
+}
+.btn-hover-only:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+
+/* Product Page */
+.product-section {
+    padding-top: 100px;
+}
+
+/* Product Zoom Effect */
+img.product-zoom {
+    transition: transform 0.3s ease;
+    cursor: zoom-in;
+}
+
+img.product-zoom:hover {
+    transform: scale(1.05);
+}
+
+.details-p{
+  text-align: justify;
+}
+.logpage{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+/* Responsive */
+/* @media (max-width: 768px) {
+    .form-section, .product-section {
+        padding-top: 120px;
+    }
+    
+    img.product-zoom:hover {
+        transform: none;
+    }
+    .carousel-item {
+        height: 300px;
+    }
+} */

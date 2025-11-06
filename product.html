@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMarT - Online Shopping</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <!-- Top Account Bar -->
+    <nav class="navbar navbar-light bg-dark py-2 px-4">
+        <div class="container-fluid">
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="login.html" class="text-decoration-none text-light small">My Account</a>
+                <a href="login.html" class="text-decoration-none text-light small">Wishlist</a>
+                <a href="login.html" class="text-decoration-none text-light small">Login</a>
+                <a href="signup.html" class="text-decoration-none text-light small">Register</a>
+                <a href="contact.html" class="text-decoration-none text-light small">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Navigation Bar (Simple) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 text-center">
+        <div class="container-fluid">
+            <div class="row w-100 align-items-center">
+                <div class="col-lg-2">
+                    <a class="navbar-brand fw-bold text-primary fs-3" href="index.html">TechMarT</a>
+                </div>
+                <div class="col-lg-8">
+                    <form class="d-flex" role="search">
+                        <input class="form-control form-control-sm me-2 border" type="search" placeholder="Search"
+                            style="width: 100%;">
+                        <button class="btn btn-outline-primary btn-sm" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="col-lg-2">
+                    <a href="#" class="nav-link d-inline-block position-relative">
+                        <i class="bi bi-cart3 fs-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bottom Navigation Bar (Main Menu) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-4 pt-0">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="shop.html">Product</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold px-3" href="product.html">Product Details</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium px-3" href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Section -->
+    <section class="product-section pt-0 mt-4">
+        <div class="container">
+            <nav aria-label="breadcrumb" class="mb-4">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none fw-semibold">Home</a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="shop.html" class="text-decoration-none fw-semibold">Product</a>
+                    </li>
+                    <li class="breadcrumb-item"><a href="shop.html" class="text-decoration-none">Premium Headphone</a>
+                    </li>
+                </ol>
+            </nav>
+
+            <div class="row">
+                <!-- Product Images -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-1">
+                        <img src="img/headphone.jpg" class="card-img-top rounded product-zoom" alt="Product Image">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="col-lg-6">
+                    <div class="card border-0">
+                        <div class="card-body bg-light">
+                            <h1 class="h2 fw-bold mb-2">Premium Headphone</h1>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="text-warning me-2">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                                <span class="text-muted">(4.5) • 128 Reviews</span>
+                            </div>
+
+                            <h3 class="text-primary fw-bold mb-3">$49.99</h3>
+
+                            <p class="text-muted mb-4 details-p">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Non consequatur, animi
+                                voluptate asperiores dolorum officia quod nisi sequi placeat id obcaecati molestiae, ad
+                                laudantium et natus eligendi veritatis hic totam exercitationem quidem pariatur in!
+                                Fugiat sed expedita sequi id ut! Sapiente, porro sequi! Quod placeat reprehenderit
+                                assumenda sint quasi veniam.
+                            </p>
+
+                            <!-- Quantity & Add to Cart -->
+                            <div class="row g-3 mb-4">
+                                <div class="col-md-4">
+                                    <label class="form-label fw-semibold">Quantity:</label>
+                                    <div class="input-group">
+                                        <button class="btn btn-outline-secondary" type="button">-</button>
+                                        <input type="number" class="form-control text-center" value="1" min="1">
+                                        <button class="btn btn-outline-secondary" type="button">+</button>
+                                    </div>
+                                </div>
+                                <div class="col-md-8 d-flex align-items-end">
+                                    <button class="btn btn-primary w-100 py-2">
+                                        <i class="bi bi-cart3 me-2"></i>Add to Cart
+                                    </button>
+                                </div>
+                                <hr>
+                                <div class="mt-3 md-0">
+                                    <p class="fw-semibold mb-3"> <strong>Shipping:</strong> 3-5 business days inside BD
+                                    </p>
+                                    <p class="fw-semibold mb-3"><strong>Return:</strong> 7 days replacement warranty</p>
+                                    <p class="fw-semibold mb-3"><strong>Stock:</strong> In Stock</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- You may like Product-->
+            <section class="container my-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 class="fw-bold mb-0">You may like</h4>
+                    <a href="product.html" class="btn text-dark btn-hover-only">View All<i
+                            class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card p-3 rounded-3 bg-white border-2 border">
+                            <a href="product.html"><img src="img/headphone.jpg" class="img-fluid mb-3 rounded"
+                                    alt="Product"></a>
+                            <hr>
+                            <div class="container">
+                                <h5 class="mb-2 fs-6">Premium Headphone</h5>
+                                <p class="text-muted small mb-2">Feel the beat</p>
+                                <p class="fw-bold fs-5 text-primary mb-3 text-muted">$49.99</p>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="product.html"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-suit-heart"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-cart-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card p-3 rounded-3 bg-white border-2 border">
+                    <a href="product.html"><img src="img/hard Drive.jpg" class="img-fluid mb-3 rounded"
+                            alt="Product"></a>
+                    <hr>
+                    <div class="container">
+                        <h5 class="mb-2 fs-6">Dell DW316 USB External DVD</h5>
+                        <p class="text-muted small mb-2">Luxury Meets Power</p>
+                        <p class="fw-bold fs-5 text-primary mb-3 text-muted">$22.99</p>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <a href="product.html"
+                            class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                            <i class="bi bi-eye"></i>
+                        </a>
+                        <a href="#"
+                            class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                            <i class="bi bi-suit-heart"></i>
+                        </a>
+                        <a href="#"
+                            class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                            <i class="bi bi-cart-plus"></i>
+                        </a>
+                    </div>
+                </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card p-3 rounded-3 bg-white border-2 border">
+                            <a href="product.html"><img src="img/Product (3).png" class="img-fluid mb-3 rounded"
+                                    alt="Product"></a>
+                            <hr>
+                            <div class="container">
+                                <h5 class="mb-2 fs-6">Premium iPhone</h5>
+                                <p class="text-muted small mb-2">Luxury Meets Power</p>
+                                <p class="fw-bold fs-5 text-primary mb-3 text-muted">$49.99</p>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="product.html"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-suit-heart"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-cart-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                        <div class="product-card p-3 rounded-3 bg-white border-2 border">
+                            <a href="product.html"><img src="img/Product (4).png" class="img-fluid mb-3 rounded"
+                                    alt="Product"></a>
+                            <hr>
+                            <div class="container">
+                                <h5 class="mb-2 fs-6">Premium Shirt</h5>
+                                <p class="text-muted small mb-2">Classic Never Fades</p>
+                                <p class="fw-bold fs-5 text-primary mb-3 text-muted">$49.99</p>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <a href="product.html"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-suit-heart"></i>
+                                </a>
+                                <a href="#"
+                                    class="icon-btn flex-fill d-flex justify-content-center align-items-center rounded-2 text-dark text-decoration-none border">
+                                    <i class="bi bi-cart-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 bg-dark text-white">
+                <div class="container-fluid d-flex justify-content-between">
+                    <p class="text-center mb-0">&copy; 2023 TechMarT. All rights reserved.</p>
+                    <p id="time" class="text-end m-0"></p>
+                </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
